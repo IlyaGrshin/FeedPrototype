@@ -1,0 +1,53 @@
+Telegram-iOS fb0e62ba8a147f0821da6aa63c09da7d79a10111 (master, 2026-10-22), the commit Packages/Display is vendored from.
+
+Unchanged copies (submodules/… → Sources/…), by scripts/vendor-context-menu.sh:
+  ComponentFlow/Source                                   → ComponentFlow
+  Components/ComponentDisplayAdapters/Sources            → ComponentDisplayAdapters
+  TelegramUI/Components/MeshTransform/MeshTransformApi   → MeshTransformApi (PublicHeaders, Sources)
+  TelegramUI/Components/MeshTransform/Sources            → MeshTransform
+  TelegramUI/Components/GlassBackgroundComponent/Sources → GlassBackgroundComponent
+  TelegramUI/Components/LensTransition/Bridge            → LensTransitionRuntime (PublicHeaders, Sources)
+  TelegramUI/Components/LensTransition/Sources           → LensTransition
+
+Ported and stripped (see each file's header), into Sources/ContextMenu:
+  ContextUI/Sources/ContextController.swift
+  TelegramUI/Components/ContextControllerImpl/Sources/ContextControllerImpl.swift
+  TelegramUI/Components/ContextControllerImpl/Sources/ContextSourceContainer.swift
+  TelegramUI/Components/ContextControllerImpl/Sources/ContextControllerPresentationNode.swift
+  TelegramUI/Components/ContextControllerImpl/Sources/ContextControllerExtractedPresentationNode.swift
+  TelegramUI/Components/ContextControllerImpl/Sources/ContextControllerActionsStackNode.swift
+Not in Telegram: ContextMenuTheme.swift, ContextMenuPresenter.swift.
+
+First ported from f1dd7a2dbd02cbbf513e75d5695d8d36d1cf5838 (contextual-chat-open, 2026-10-07; `passthroughHitTest` was
+already taken from master). Carried over from master fb0e62b (diff of the upstream files f1dd7a2 → fb0e62b):
+  ContextController.swift: `ContextControllerReferenceViewInfo.centersMorphedActions`; `Items.usesClearGlass` and
+  `Items.glassBlurRadius`.
+  ContextControllerActionsStackNode.swift: the stack's `usesClearGlass`/`glassBlurRadius` (clear glass tint and the
+  native blur radius on the glass and the lens container); `animateOut(currentSource:…)`, the morph closing into the
+  source as it is now (LensTransitionContainer re-resolves its outline, or closes into a replacement view).
+  ContextControllerExtractedPresentationNode.swift: `replaceItems` hands the glass options to the stack; a centered
+  morph anchor (`centersMorphedActions`); the close passes this pass's resolved morph source.
+  ContextControllerImpl.swift: `ContainerViewLayout` takes `reservedCorners: .none, division: nil`.
+Not carried over: iPhone Duo (side strips, `presentsFloatingPanels`, the preview band beside a strip) and the
+`.controller` source's preview placement, both in code stripped from the port.
+
+App-side changes to the ported files:
+  ContextControllerExtractedPresentationNode.swift: the hidden scroller's pan is disabled while the menu fits on
+  screen, so it can't cancel the touches of controls (sliders) in a custom page; the scroller/overscroll modes kept.
+  ContextController.swift: `Items.screenEdgeInset`, `Items.cornerRadius`, `Items.topCornerRadius` and
+  `Items.sourceOverhang` (nil keeps Telegram's 16pt side inset, 30pt glass radius all round and a morphing menu
+  starting on its source's top), applied in ContextControllerExtractedPresentationNode.swift's placement and the
+  stack's glass.
+  LensTransition/LensTransitionContainer.swift (otherwise unchanged): `topCornerRadius` — UIKit's morph takes one
+  radius from its previews, so it is given the top one and `MorphCornerDriver` gives UIKit's `cornerRadii`
+  presentation modifiers on the morph's layers (`MagicMorphView`'s, `MagicMorphLayer`, its `clippingLayer`) a subclass
+  that scales their bottom corners (fallback: the glass holds the top radius all round while a morph runs and opens
+  its bottom corners out once the opening has been handed back); `foldsIntoSource` (`Items.foldsIntoSource`, threaded
+  through the stack's `NavigationContainer.update`): the close folds the menu's own glass into a
+  `GlassContextExtractableContainer` source's lent glass in the menu's glass container (`fold(into:)`, `FoldDriver`,
+  on UIKit's close measured and fitted as `Fold`'s springs) instead of UIKit's morph, which drew the closing menu in a
+  clearer glass of its own.
+  ContextControllerActionsStackNode.swift: the `.system` row layout (`ContextMenuTheme.systemDay`, `isChecked`);
+  Telegram's `ItemSelectionRecognizer` and the right-swipe pop of pushed pages are kept.
+  ContextControllerImpl.swift: presented by itself into the source's window (`present(in:)`), `animatedOut`; a close
+  leaves the window 3 s in even if UIKit never reports its morph complete (it sometimes doesn't).

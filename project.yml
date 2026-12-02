@@ -1,0 +1,53 @@
+name: FeedPrototype
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  # Telegram-iOS's Display (with AsyncDisplayKit, SwiftSignalKit, …), vendored by scripts/vendor-display.sh.
+  Display:
+    path: Packages/Display
+  # The feed on Display's ListView (Swift 5, like Display).
+  NewsFeed:
+    path: Packages/NewsFeed
+  # Candles as a line or candlesticks for the cashtag card (Swift 5, on Display).
+  PriceChart:
+    path: Packages/PriceChart
+  # Telegram's context menu with the glass and liquid-morph modules it builds on, vendored (Swift 5, on Display).
+  ContextMenu:
+    path: Packages/ContextMenu
+  # The Metal stone on the $GRAM card.
+  GramDiamond:
+    path: Packages/GramDiamond
+targets:
+  FeedPrototype:
+    type: application
+    platform: iOS
+    sources:
+      - path: FeedPrototype
+    dependencies:
+      - package: Display
+      - package: NewsFeed
+      - package: PriceChart
+      - package: ContextMenu
+      - package: GramDiamond
+    settings:
+      base:
+        # Set your own to run on a device (Signing & Capabilities in Xcode, or DEVELOPMENT_TEAM here).
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.feedprototype
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_CFBundleDisplayName: Feed Prototype
+        CODE_SIGN_STYLE: Automatic
+        # No app icon (xcodegen asks for "AppIcon" by default).
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        # Keys the generated Info.plist can't take (`CADisableMinimumFrameDurationOnPhone`).
+        INFOPLIST_FILE: FeedPrototype/Info.plist

@@ -1,0 +1,515 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F82AC71B014C55FFCB97F17 /* NewsFeedSearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BBC0E4CE32800947C98DBA /* NewsFeedSearchBar.swift */; };
+		1389E9FB9743C5F2AE559C82 /* BackdropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B99A16C200F3D3D569F4C6 /* BackdropView.swift */; };
+		1B0BB2EDAD1C61BD56EB0D83 /* NewsFeedRipple.swift in Sources */ = {isa = PBXBuildFile; fileRef = D29CEE81E786750D6FFF2913 /* NewsFeedRipple.swift */; };
+		1F7614DE158E923EB38F31B3 /* NewsFeed in Frameworks */ = {isa = PBXBuildFile; productRef = C0B68664CF38A67C5DB393A6 /* NewsFeed */; };
+		34B84D7C4BE923EF66AC2391 /* FeedPrototypeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DA5AFB2EE61164DA0B7F7E0 /* FeedPrototypeApp.swift */; };
+		49AB442606021CA8E403B339 /* KeyboardPrewarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 231F197529D429025EFFBFB1 /* KeyboardPrewarm.swift */; };
+		59BDC948A58A0F835ECAB1F5 /* Display in Frameworks */ = {isa = PBXBuildFile; productRef = 3F3840DD895A1F504814C1CC /* Display */; };
+		605BE8626A0EBFB331070831 /* GramDiamond in Frameworks */ = {isa = PBXBuildFile; productRef = 60E19A23AD56FAEA3032726B /* GramDiamond */; };
+		6B1A4D101BE1A623D78B8126 /* PriceChart in Frameworks */ = {isa = PBXBuildFile; productRef = 55249E744ACFDD8F15A3E77D /* PriceChart */; };
+		921115E87014AE3190509FD2 /* NewsFeedModeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3B44B995156388E8F41A38 /* NewsFeedModeButton.swift */; };
+		99593EC60D4A5ED0B847275A /* NewsFeedMenuSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99EAA2EDD034A8D36F0BEF98 /* NewsFeedMenuSource.swift */; };
+		9C532BEA00E34B09A7254B40 /* NewsFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C611BF68B93BABC950913D9 /* NewsFeedView.swift */; };
+		9D5124D2D7697AFA274205A0 /* GramCardStone.swift in Sources */ = {isa = PBXBuildFile; fileRef = DABED3C10517F4075CF810B2 /* GramCardStone.swift */; };
+		ABEFB546B76DEB8DBDE05C92 /* NewsTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EF7B6B12C81569A2D0497EB /* NewsTabBar.swift */; };
+		B048328E649DA2CEB0EDCD1D /* BuyGramSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A594A42747957F7E55AF272 /* BuyGramSheet.swift */; };
+		B23AE4DD7768A2779D81E077 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E88B33575634F7E48358299F /* Assets.xcassets */; };
+		B4AB21F1ABF1C64AAF92A46C /* GramMarketSnapshot.json in Resources */ = {isa = PBXBuildFile; fileRef = 273A3158A53B560F5CFB20EC /* GramMarketSnapshot.json */; };
+		C47FD0F06685E84A526FC6F1 /* NewsFeedTuningPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D79F83D3E15831BC12607DF3 /* NewsFeedTuningPanel.swift */; };
+		C615114AB941DD345A521B30 /* ContextMenu in Frameworks */ = {isa = PBXBuildFile; productRef = 7C72032511AE5DDD29AF808D /* ContextMenu */; };
+		D4C1EEFFCECC4A9552AB952A /* FeedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A77728CD8192E5C5FE29AFC /* FeedScreen.swift */; };
+		D7B1E2372BF9BAD91AF5EADC /* CashtagSearchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF3F20D65F3FCC68B176696 /* CashtagSearchController.swift */; };
+		DFACCF7AD6CCB35F7C8125D5 /* DisplayCornerRadius.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F1DBDBDBCD78664DA89903 /* DisplayCornerRadius.swift */; };
+		EF49870ED6EB3607D152D45F /* KeepsTintColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CD33FA220962F35B89CAB1D /* KeepsTintColors.swift */; };
+		F0B07E1D36F7F47A3062A516 /* GramMarket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24CF9B677479B46C912B73FA /* GramMarket.swift */; };
+		F1ACFAFFD4573FAFCFF8BA28 /* MockNewsFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C81115F2395C6CAE784346 /* MockNewsFeed.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		231F197529D429025EFFBFB1 /* KeyboardPrewarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardPrewarm.swift; sourceTree = "<group>"; };
+		24CF9B677479B46C912B73FA /* GramMarket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GramMarket.swift; sourceTree = "<group>"; };
+		273A3158A53B560F5CFB20EC /* GramMarketSnapshot.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = GramMarketSnapshot.json; sourceTree = "<group>"; };
+		2A77728CD8192E5C5FE29AFC /* FeedScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedScreen.swift; sourceTree = "<group>"; };
+		2BB006DF27489D3CD2E73EDE /* FeedPrototype.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FeedPrototype.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CD33FA220962F35B89CAB1D /* KeepsTintColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepsTintColors.swift; sourceTree = "<group>"; };
+		4CF3F20D65F3FCC68B176696 /* CashtagSearchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CashtagSearchController.swift; sourceTree = "<group>"; };
+		6DA5AFB2EE61164DA0B7F7E0 /* FeedPrototypeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedPrototypeApp.swift; sourceTree = "<group>"; };
+		6F17AE87253DAA476938141A /* ContextMenu */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ContextMenu; path = Packages/ContextMenu; sourceTree = SOURCE_ROOT; };
+		7C611BF68B93BABC950913D9 /* NewsFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedView.swift; sourceTree = "<group>"; };
+		8A594A42747957F7E55AF272 /* BuyGramSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuyGramSheet.swift; sourceTree = "<group>"; };
+		99EAA2EDD034A8D36F0BEF98 /* NewsFeedMenuSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedMenuSource.swift; sourceTree = "<group>"; };
+		9A835D644123CFEF8A3A97EA /* NewsFeed */ = {isa = PBXFileReference; lastKnownFileType = folder; name = NewsFeed; path = Packages/NewsFeed; sourceTree = SOURCE_ROOT; };
+		9EF7B6B12C81569A2D0497EB /* NewsTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsTabBar.swift; sourceTree = "<group>"; };
+		A8F1DBDBDBCD78664DA89903 /* DisplayCornerRadius.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayCornerRadius.swift; sourceTree = "<group>"; };
+		AF33BABEC6F060C1323B742F /* GramDiamond */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GramDiamond; path = Packages/GramDiamond; sourceTree = SOURCE_ROOT; };
+		B4BBC0E4CE32800947C98DBA /* NewsFeedSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedSearchBar.swift; sourceTree = "<group>"; };
+		B9C81115F2395C6CAE784346 /* MockNewsFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNewsFeed.swift; sourceTree = "<group>"; };
+		C82566D4D43E57AFB783AE35 /* Display */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Display; path = Packages/Display; sourceTree = SOURCE_ROOT; };
+		C90CD847E6435D8AEC52156E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D29CEE81E786750D6FFF2913 /* NewsFeedRipple.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedRipple.swift; sourceTree = "<group>"; };
+		D79F83D3E15831BC12607DF3 /* NewsFeedTuningPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedTuningPanel.swift; sourceTree = "<group>"; };
+		DABED3C10517F4075CF810B2 /* GramCardStone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GramCardStone.swift; sourceTree = "<group>"; };
+		E56D2ABC651AD51F92BFA982 /* PriceChart */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PriceChart; path = Packages/PriceChart; sourceTree = SOURCE_ROOT; };
+		E5B99A16C200F3D3D569F4C6 /* BackdropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackdropView.swift; sourceTree = "<group>"; };
+		E88B33575634F7E48358299F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE3B44B995156388E8F41A38 /* NewsFeedModeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsFeedModeButton.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		47CD87F06DFAAAB7F0E7C340 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59BDC948A58A0F835ECAB1F5 /* Display in Frameworks */,
+				1F7614DE158E923EB38F31B3 /* NewsFeed in Frameworks */,
+				6B1A4D101BE1A623D78B8126 /* PriceChart in Frameworks */,
+				C615114AB941DD345A521B30 /* ContextMenu in Frameworks */,
+				605BE8626A0EBFB331070831 /* GramDiamond in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14F27194B949BB8B71508FE4 = {
+			isa = PBXGroup;
+			children = (
+				2939E08B1E93EB01FA59ABA2 /* FeedPrototype */,
+				BEE2430FE847B9F8C68DC146 /* Packages */,
+				5AC78913F38D541244CE46E2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2445D4C4E20F0C50F01DFBAB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E88B33575634F7E48358299F /* Assets.xcassets */,
+				273A3158A53B560F5CFB20EC /* GramMarketSnapshot.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2939E08B1E93EB01FA59ABA2 /* FeedPrototype */ = {
+			isa = PBXGroup;
+			children = (
+				C90CD847E6435D8AEC52156E /* Info.plist */,
+				7B64D9147FF5DA2C32BCC323 /* App */,
+				CCB6AD517B8A2640CDEE0B62 /* Model */,
+				2445D4C4E20F0C50F01DFBAB /* Resources */,
+				61F68D600DECBE79C141276C /* Views */,
+			);
+			path = FeedPrototype;
+			sourceTree = "<group>";
+		};
+		5AC78913F38D541244CE46E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2BB006DF27489D3CD2E73EDE /* FeedPrototype.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		61F68D600DECBE79C141276C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E5B99A16C200F3D3D569F4C6 /* BackdropView.swift */,
+				8A594A42747957F7E55AF272 /* BuyGramSheet.swift */,
+				4CF3F20D65F3FCC68B176696 /* CashtagSearchController.swift */,
+				A8F1DBDBDBCD78664DA89903 /* DisplayCornerRadius.swift */,
+				2A77728CD8192E5C5FE29AFC /* FeedScreen.swift */,
+				DABED3C10517F4075CF810B2 /* GramCardStone.swift */,
+				4CD33FA220962F35B89CAB1D /* KeepsTintColors.swift */,
+				231F197529D429025EFFBFB1 /* KeyboardPrewarm.swift */,
+				99EAA2EDD034A8D36F0BEF98 /* NewsFeedMenuSource.swift */,
+				FE3B44B995156388E8F41A38 /* NewsFeedModeButton.swift */,
+				D29CEE81E786750D6FFF2913 /* NewsFeedRipple.swift */,
+				B4BBC0E4CE32800947C98DBA /* NewsFeedSearchBar.swift */,
+				D79F83D3E15831BC12607DF3 /* NewsFeedTuningPanel.swift */,
+				7C611BF68B93BABC950913D9 /* NewsFeedView.swift */,
+				9EF7B6B12C81569A2D0497EB /* NewsTabBar.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7B64D9147FF5DA2C32BCC323 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6DA5AFB2EE61164DA0B7F7E0 /* FeedPrototypeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BEE2430FE847B9F8C68DC146 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				6F17AE87253DAA476938141A /* ContextMenu */,
+				C82566D4D43E57AFB783AE35 /* Display */,
+				AF33BABEC6F060C1323B742F /* GramDiamond */,
+				9A835D644123CFEF8A3A97EA /* NewsFeed */,
+				E56D2ABC651AD51F92BFA982 /* PriceChart */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		CCB6AD517B8A2640CDEE0B62 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				24CF9B677479B46C912B73FA /* GramMarket.swift */,
+				B9C81115F2395C6CAE784346 /* MockNewsFeed.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		31A7632220D7E936B4378162 /* FeedPrototype */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8B66E296E5DB0754397A038 /* Build configuration list for PBXNativeTarget "FeedPrototype" */;
+			buildPhases = (
+				D9F7202B6A25C6E9F6364CD4 /* Sources */,
+				BFF3C5503C3B5104865D1B4D /* Resources */,
+				47CD87F06DFAAAB7F0E7C340 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FeedPrototype;
+			packageProductDependencies = (
+				3F3840DD895A1F504814C1CC /* Display */,
+				C0B68664CF38A67C5DB393A6 /* NewsFeed */,
+				55249E744ACFDD8F15A3E77D /* PriceChart */,
+				7C72032511AE5DDD29AF808D /* ContextMenu */,
+				60E19A23AD56FAEA3032726B /* GramDiamond */,
+			);
+			productName = FeedPrototype;
+			productReference = 2BB006DF27489D3CD2E73EDE /* FeedPrototype.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D79B94CCA01EBD80E516A13A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					31A7632220D7E936B4378162 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0CAA2C2FAB79A184D3B3D8FA /* Build configuration list for PBXProject "FeedPrototype" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 14F27194B949BB8B71508FE4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B99B8F72D0176F19EC6CE500 /* XCLocalSwiftPackageReference "Packages/ContextMenu" */,
+				CC0DFBBA6DCB40A347FF1394 /* XCLocalSwiftPackageReference "Packages/Display" */,
+				D7F579F99515C717B969A28A /* XCLocalSwiftPackageReference "Packages/GramDiamond" */,
+				832053ECE249D6611307C123 /* XCLocalSwiftPackageReference "Packages/NewsFeed" */,
+				D07A04F804B65BDD31A78CFE /* XCLocalSwiftPackageReference "Packages/PriceChart" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5AC78913F38D541244CE46E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				31A7632220D7E936B4378162 /* FeedPrototype */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BFF3C5503C3B5104865D1B4D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B23AE4DD7768A2779D81E077 /* Assets.xcassets in Resources */,
+				B4AB21F1ABF1C64AAF92A46C /* GramMarketSnapshot.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D9F7202B6A25C6E9F6364CD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1389E9FB9743C5F2AE559C82 /* BackdropView.swift in Sources */,
+				B048328E649DA2CEB0EDCD1D /* BuyGramSheet.swift in Sources */,
+				D7B1E2372BF9BAD91AF5EADC /* CashtagSearchController.swift in Sources */,
+				DFACCF7AD6CCB35F7C8125D5 /* DisplayCornerRadius.swift in Sources */,
+				34B84D7C4BE923EF66AC2391 /* FeedPrototypeApp.swift in Sources */,
+				D4C1EEFFCECC4A9552AB952A /* FeedScreen.swift in Sources */,
+				9D5124D2D7697AFA274205A0 /* GramCardStone.swift in Sources */,
+				F0B07E1D36F7F47A3062A516 /* GramMarket.swift in Sources */,
+				EF49870ED6EB3607D152D45F /* KeepsTintColors.swift in Sources */,
+				49AB442606021CA8E403B339 /* KeyboardPrewarm.swift in Sources */,
+				F1ACFAFFD4573FAFCFF8BA28 /* MockNewsFeed.swift in Sources */,
+				99593EC60D4A5ED0B847275A /* NewsFeedMenuSource.swift in Sources */,
+				921115E87014AE3190509FD2 /* NewsFeedModeButton.swift in Sources */,
+				1B0BB2EDAD1C61BD56EB0D83 /* NewsFeedRipple.swift in Sources */,
+				0F82AC71B014C55FFCB97F17 /* NewsFeedSearchBar.swift in Sources */,
+				C47FD0F06685E84A526FC6F1 /* NewsFeedTuningPanel.swift in Sources */,
+				9C532BEA00E34B09A7254B40 /* NewsFeedView.swift in Sources */,
+				ABEFB546B76DEB8DBDE05C92 /* NewsTabBar.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4214C256718FC6B84842905B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6EB179C6DF8010EC38EC705C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FeedPrototype/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Feed Prototype";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.feedprototype;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B17A35358B2F1D0C9C50CA34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F081A47DD0CCECF32D52AF87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FeedPrototype/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Feed Prototype";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.feedprototype;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0CAA2C2FAB79A184D3B3D8FA /* Build configuration list for PBXProject "FeedPrototype" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4214C256718FC6B84842905B /* Debug */,
+				B17A35358B2F1D0C9C50CA34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A8B66E296E5DB0754397A038 /* Build configuration list for PBXNativeTarget "FeedPrototype" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F081A47DD0CCECF32D52AF87 /* Debug */,
+				6EB179C6DF8010EC38EC705C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		832053ECE249D6611307C123 /* XCLocalSwiftPackageReference "Packages/NewsFeed" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/NewsFeed;
+		};
+		B99B8F72D0176F19EC6CE500 /* XCLocalSwiftPackageReference "Packages/ContextMenu" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ContextMenu;
+		};
+		CC0DFBBA6DCB40A347FF1394 /* XCLocalSwiftPackageReference "Packages/Display" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Display;
+		};
+		D07A04F804B65BDD31A78CFE /* XCLocalSwiftPackageReference "Packages/PriceChart" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PriceChart;
+		};
+		D7F579F99515C717B969A28A /* XCLocalSwiftPackageReference "Packages/GramDiamond" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/GramDiamond;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3F3840DD895A1F504814C1CC /* Display */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Display;
+		};
+		55249E744ACFDD8F15A3E77D /* PriceChart */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PriceChart;
+		};
+		60E19A23AD56FAEA3032726B /* GramDiamond */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GramDiamond;
+		};
+		7C72032511AE5DDD29AF808D /* ContextMenu */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ContextMenu;
+		};
+		C0B68664CF38A67C5DB393A6 /* NewsFeed */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NewsFeed;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D79B94CCA01EBD80E516A13A /* Project object */;
+}
